@@ -1,0 +1,16 @@
+{
+  "name": "icon-generator",
+  "version": "1.0.0",
+  "description": "Generate favicons and app icons from a single source image",
+  "main": "generate-icons.js",
+  "bin": {
+    "generate-icons": "./generate-icons.js"
+  },
+  "scripts": {
+    "generate": "node generate-icons.js"
+  },
+  "dependencies": {
+    "sharp": "^0.33.0",
+    "to-ico": "^1.1.5"
+  }
+}
